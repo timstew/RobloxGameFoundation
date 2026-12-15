@@ -1,6 +1,11 @@
 --!strict
 -- Pure state machine. The service owns membership, clocks and replication.
-type Rules = { roundSeconds: number, resultsSeconds: number, pulseCooldown: number, pulsesPerPlayer: number }
+type Rules = {
+	read roundSeconds: number,
+	read resultsSeconds: number,
+	read pulseCooldown: number,
+	read pulsesPerPlayer: number,
+}
 type Phase = "Waiting" | "Active" | "Won" | "Expired"
 export type State = {
 	id: number,

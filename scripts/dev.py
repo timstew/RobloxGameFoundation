@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build"
 PLACE = BUILD / "RobloxGameFoundation.rbxlx"
 TYPES = BUILD / "globalTypes.d.luau"
-TYPES_REF = "2f42ede46764cfcc6ad569a395c38bbfd3878342"
+TYPES_REF = "03e09704c8857b662819b56eb26d813adf184731"
 LUAU_REF = "0.750"
 ARCHIVES = {
     "Darwin": ("macos", "e8f395aa1e9451e1d0fd24d5a4a24be98e54b525e3a38ac10ece717efe028e01"),
@@ -114,7 +114,7 @@ def main():
             run("selene", "generate-roblox-std")
         run("selene", "src", "tests")
         fetch(f"https://raw.githubusercontent.com/JohnnyMorganz/luau-lsp/{TYPES_REF}/scripts/globalTypes.d.luau",
-              TYPES, "7db9cd4fe55a4d26f3f7d5a39b6279a376f95a6c055c71d5591c26a1d525aaf2")
+              TYPES, "e722cb7e0c4f50402f29c1d60d45fa9be107a5166627b0d3fa503c307df4069f")
         run("rojo", "sourcemap", "-o", "build/map.json")
         run("luau-lsp", "analyze", "--platform", "roblox", "--sourcemap", "build/map.json",
             "--definitions", TYPES, "src", "tests")

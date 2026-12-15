@@ -20,7 +20,10 @@ local function finish(passed: boolean)
 	service:EndTest(result)
 end
 report.OnServerEvent:Connect(function(player: Player, id: number, accepted: number)
-	local remote = storage.Foundation.Pulse
+	local remote = storage.Foundation:FindFirstChild("Pulse")
+	if not remote or not remote:IsA("RemoteEvent") then
+		return
+	end
 	if seen[player] or remote:GetAttribute("RoundId") ~= id or accepted <= 0 then
 		return
 	end
