@@ -1,0 +1,21 @@
+{
+  "name": "RobloxGameFoundation",
+  "tree": {
+    "$className": "DataModel",
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": { "Technology": "Voxel" }
+    },
+    "ReplicatedStorage": {
+      "Foundation": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "FoundationServer": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "FoundationClient": { "$path": "src/client" }
+      }
+    }
+  }
+}

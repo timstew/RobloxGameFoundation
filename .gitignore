@@ -1,0 +1,13 @@
+/build/
+/Packages/
+/ServerPackages/
+/roblox.yml
+*.rbxl*
+*.rbxm*
+*.log
+*.pem
+*.key
+.env*
+.DS_Store
+__pycache__/
+.venv/
